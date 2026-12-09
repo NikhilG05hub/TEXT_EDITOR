@@ -1,7 +1,5 @@
 # TEXT_EDITOR
 
-# TEXT_EDITOR
-
 ## About the Project
 
 TEXT_EDITOR is a command-line text editor developed using C programming on Linux.
